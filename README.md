@@ -18,4 +18,6 @@ The script goes by the letter a key types, so this is for Dvorak. For arrows on 
 
 To use it, install [AutoHotkey v1](https://www.autohotkey.com/docs/v1/) and run `main.ahk`.
 
-The switch with both Ctrl keys comes from a Dvorak script by Torben Gundtofte-Bruun.
+## License
+
+MIT. The switch with both Ctrl keys comes from a Dvorak script by Torben Gundtofte-Bruun.
